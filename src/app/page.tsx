@@ -43,8 +43,8 @@ export default function Home() {
 
 			{/* Speaker Section */}
 			<SectionBody
-				title="ACM Speaker Series Fall 2026"
-				content="ACM has Three Speaker Series events planned for Fall 2026.
+				title="ACM Speaker Series Spring 2027"
+				content="ACM has Three Speaker Series events planned for Spring 2027.
 				These events will feature guest speakers providing their experiences and career pathes.
 				Stay tuned for more details on dates and speakers!"
 				content2="Free Food and Drinks will be provided at all events"

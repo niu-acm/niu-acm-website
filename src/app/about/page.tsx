@@ -22,12 +22,11 @@ export default function Home() {
             >       
                 <AboutBoard
                     members={[
-                        { name: "Brett Williams", position: "Chair", imageUrl: "" },
-                        { name: "Jared Fleck", position: "Vice Chair", imageUrl: "" },
-                        { name: "Antonio Ibarra", position: "Treasurer", imageUrl:"" },
-                        { name: "Emmett O'Callaghan", position: "Secretary", imageUrl: "https://github.com/user-attachments/assets/86161224-d3d7-47f9-bee5-d347b7417cf7"},
-                        { name: "Jared Fleck", position: "SIG/Workshop Lead Officer", imageUrl:"" },  
-                        { name: "Maoyuan Sun", position: "Faculty Advisor", imageUrl: "" },                   
+                        { name: "Brett Williams", position: "Chair", imageUrl: "https://media.licdn.com/dms/image/v2/D4D03AQEt_TAytsHeng/profile-displayphoto-shrink_200_200/B4DZbrE5awIEAY-/0/1747700652676?e=1799280000&v=beta&t=yZg1iqQyWDTzoS09PQ4G3kieXzRi27VacZ34PIwLYQ8" },
+                        { name: "Antonio Ibarra", position: "Vice Chair", imageUrl: "https://media.licdn.com/dms/image/v2/D5603AQEWbLRlRUNguw/profile-displayphoto-shrink_800_800/B56ZY6040XGUAc-/0/1744743667325?e=1799280000&v=beta&t=EpApvHU6dmZCkhyKALox_gurODCk71OH5iOpXxySVjA" },
+                        { name: "Emmett O'Callaghan", position: "Treasurer", imageUrl:"https://media.licdn.com/dms/image/v2/D5603AQHiU-aDrm2p3Q/profile-displayphoto-scale_400_400/B56aC4GJ8NJ4Ag-/0/1789795017879?e=1799280000&v=beta&t=1k7tUVDdDZjTUAQcMN9Smh2YFVXOIEJZmyof2Bu2i24" },
+                        { name: "Christos Giapitzoglou", position: "Secretary", imageUrl: "https://media.licdn.com/dms/image/v2/D5603AQHchAjWQVEmwg/profile-displayphoto-scale_400_400/B56aCPxF3.G0Ag-/0/1789118407201?e=1799280000&v=beta&t=YeWBxGQ0v59Y3LNsIiTuNyks9M6sLrtGZXf5fOvoIWU"},
+                        { name: "Maoyuan Sun", position: "Faculty Advisor", imageUrl: "https://media.licdn.com/dms/image/v2/D5603AQHRN5VRjLikcg/profile-displayphoto-scale_400_400/B56ZnJl25FHcAg-/0/1760023786986?e=1799280000&v=beta&t=VxSk_97RhJQOkZoBALZeGA9z-eQ_Jc8I5PWNb6B5xLQ" },                   
                      ]}
                     />  
             </div>

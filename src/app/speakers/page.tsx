@@ -13,22 +13,26 @@ export default function Home() {
                 title="Industry Speakers"
                 content="ACM at NIU regularly hosts talks from industry professionals in the technology field. These speakers share their insights, experiences, and knowledge on various topics related to computer science and technology. Past speakers have included software engineers, data scientists, cybersecurity experts, and tech entrepreneurs. These events provide valuable learning opportunities for students and help them stay updated with the latest trends in the tech industry."
                 imageSrc2="https://github.com/user-attachments/assets/f64f5d13-134c-43d9-97ae-4daa162c6629"
-                />
-
+            />
+            
             <SectionBody
-                title="September 30th:"
-                content="IBM Career connect"
+                title="January 21st: Joe Zozzaro"
+                content="Principal Solutions Engineer at BMC Software"
+                imageSrc2=""
+            />      
+            <SectionBody
+                title="February 18th:"
+                content="TBA"
                 imageSrc2=""
             />
-
             <SectionBody
-                title="October 13th:"
-                content="DOUBLE FEATURE!! Elise Garnet & Jeff DeBuhr, Industry Software Engineering 101"
+                title="March 18th:"
+                content="TBA"
                 imageSrc2=""
             />
             <SectionBody
-                title="November 19th:"
-                content="IdeaNova"
+                title="April 15th:"
+                content="TBA"
                 imageSrc2=""
             />
 

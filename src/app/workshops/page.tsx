@@ -61,11 +61,11 @@ export default function Home() {
 
                     {/* Schedule  */}
                     <SectionBody
-                        title="Fall 2026 Workshop Schedule"
+                        title="Spring 2027 Workshop Schedule"
                         content={`       
                             TBA
                             `}
-                        content2="Meetings held in Psych CS building"
+                        content2="SIG Meetings are currently suspended for Spring 2027. Please check back later for updates."
                     />
 
                 </div>
